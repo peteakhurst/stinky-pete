@@ -1,0 +1,22 @@
+{
+  "name": "stinky-pete",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "pixels": "node tools/pixels.js",
+    "import-art": "node tools/import-pixellab.js",
+    "sprite-map": "node tools/sprite-map.js",
+    "sfx": "node tools/sfx.js"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "pngjs": "7.0.0",
+    "vite": "8.3.8"
+  }
+}

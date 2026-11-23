@@ -1,0 +1,32 @@
+{
+  "stand": {
+    "frames": 1,
+    "frameWidth": 64,
+    "frameHeight": 64
+  },
+  "idle": {
+    "frames": 4,
+    "frameWidth": 64,
+    "frameHeight": 64
+  },
+  "jump": {
+    "frames": 9,
+    "frameWidth": 64,
+    "frameHeight": 64
+  },
+  "lasso": {
+    "frames": 9,
+    "frameWidth": 64,
+    "frameHeight": 64
+  },
+  "run": {
+    "frames": 6,
+    "frameWidth": 64,
+    "frameHeight": 64
+  },
+  "shoot": {
+    "frames": 7,
+    "frameWidth": 64,
+    "frameHeight": 64
+  }
+}

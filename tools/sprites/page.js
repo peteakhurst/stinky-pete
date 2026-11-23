@@ -1,0 +1,35 @@
+// Recipe page: parchment with a chilli stamp. 2 frames for a little bob/shine.
+export default {
+  out: 'public/assets/sprites/page.png',
+  palette: { w: '#ffffff', k: '#2b1810', p: '#fff1c4', s: '#e8cf8f', l: '#9c7b4a', r: '#ff004d', g: '#00b543' },
+  frames: [
+    [
+      '.kkkkkkkkkk.',
+      '.kppppppppk.',
+      '.kpllllllpk.',
+      '.kppppppppk.',
+      '.kpllllplpk.',
+      '.kppppppppk.',
+      '.kpllpppgpk.',
+      '.kppppprrpk.',
+      '.kpllpprrpk.',
+      '.kpppppprpk.',
+      '.ksssssssk..',
+      '.kkkkkkkk...',
+    ],
+    [
+      '.kkkkkkkkkk.',
+      '.kpppppppwk.',
+      '.kpllllllpk.',
+      '.kppppppppk.',
+      '.kpllllplpk.',
+      '.kppppppppk.',
+      '.kpllpppgpk.',
+      '.kppppprrpk.',
+      '.kpllpprrpk.',
+      '.kpppppprpk.',
+      '.ksssssssk..',
+      '.kkkkkkkk...',
+    ],
+  ],
+};

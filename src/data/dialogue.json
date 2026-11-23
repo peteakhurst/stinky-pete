@@ -1,0 +1,21 @@
+{
+  "intro": [
+    { "speaker": "Narrator", "text": "Dusty Gulch. The night before the Great Chilli Cook-Off." },
+    { "speaker": "Pete", "text": "Grandma Rosa's chilli... perfect. Just like her recipe says." },
+    { "speaker": "Narrator", "text": "CRASH! Bandits burst through the kitchen window!" },
+    { "speaker": "Baron Von Bland", "text": "Spice is a crime, Pete. And this recipe is EVIDENCE." },
+    { "speaker": "Narrator", "text": "RRRRIP! Five pages scatter into the night." },
+    { "speaker": "Pete", "text": "Nobody tears up Grandma's recipe. Nobody.", "choices": [
+      { "text": "Saddle up!", "next": "level1" },
+      { "text": "Take a bath first", "next": "bath" }
+    ]}
+  ],
+  "bath": [
+    { "speaker": "Pete", "text": "...No time. The stink stays." },
+    { "speaker": "Narrator", "text": "Somewhere, a cactus wilted." }
+  ],
+  "page1": [
+    { "speaker": "Pete", "text": "Page one! Beans!" },
+    { "speaker": "Grandma Rosa", "text": "\"Soak the beans overnight, mijo. Patience is a flavour too.\"" }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "stand": {
+    "frames": 1,
+    "frameWidth": 48,
+    "frameHeight": 48
+  },
+  "walk": {
+    "frames": 6,
+    "frameWidth": 48,
+    "frameHeight": 48
+  }
+}
