@@ -29,4 +29,4 @@ npm run dev
 
 - `src/scenes/` holds the Boot, Preload, Game and Win scenes. `src/data/` holds the level maps, the level list (parallax layers, sky, music) and the story dialogue.
 - The art was generated with PixelLab and imported with `npm run import-art`. `tools/` has small scripts for code-drawn sprites, sprite maps and sound effects.
-- It was vibe coded with Claude: Claude did the scaffolding, art pipeline and story, and I wrote and tuned the gameplay.
+- It was vibe coded with Claude.
